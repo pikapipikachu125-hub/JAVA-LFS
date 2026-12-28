@@ -1,18 +1,18 @@
 package day13;
-/// without parameter it return ahh default number given in constructor
+
 
 public class constructor {
     public static void main(String[] args) {
-        student1 s= new student1();
+        student s= new student();
         s.display();
 }
 }
-class student1{
+class student{
     int a;
     int b;
     String name;
 
-    student1() {
+    student() {
         a=10;
         b=20;
         name ="Saran";
