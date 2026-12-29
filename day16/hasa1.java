@@ -4,7 +4,7 @@ class teacher{
     String name;
 
     teacher(String name){
-        this.name= name;
+        this.name= name; // association
 
     }
     void teach(student s){
@@ -21,7 +21,7 @@ class student{
     }
 }
 
-public class hasa {
+public class hasa1 {
     public static void main(String[] args) {
         teacher t = new teacher("Saran");
         student s = new  student("Abc");
