@@ -19,5 +19,10 @@ class  abc implements  a, b{
     }
 }
 public class mutipleinheritance {
-    
+    public static void main(String[] args) {
+        abc e = new abc();
+        e.z();
+        e.y();
+        e.w();
+    }
 }
