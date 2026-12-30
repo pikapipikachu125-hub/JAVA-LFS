@@ -1,0 +1,12 @@
+package day17;
+
+public class calpackage {
+
+    public void add(int a , int b) {
+        System.out.println("Sum = "+(a+b));
+    }
+    public  void sub(int a, int b){
+        System.out.println("Sub = "+(a-b));
+    }
+    
+}

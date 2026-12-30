@@ -24,7 +24,7 @@ class Emp3 extends company{
     }
 }
 
-public class hierarchicalinheritance {
+public class hierarchicalinheritance1 {
     public static void main(String[] args) {
         Emp1 e = new Emp1();
         e.display();
