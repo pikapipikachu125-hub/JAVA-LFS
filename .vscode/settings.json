@@ -4,5 +4,17 @@
         "day01"
     ],
     "java.project.referencedLibraries": [],
-    "java.debug.settings.onBuildFailureProceed": true
+    "java.debug.settings.onBuildFailureProceed": true,
+    "cSpell.words": [
+        "Arun",
+        "cabt",
+        "complier",
+        "inheritancemultilevel",
+        "mythread",
+        "prbblm",
+        "Rectanangle",
+        "threadfile",
+        "threadinclass",
+        "threadsleep"
+    ]
 }

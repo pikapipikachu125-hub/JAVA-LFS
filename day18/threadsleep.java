@@ -1,6 +1,7 @@
 package day18;
 
 class mythread2 extends Thread {
+    @SuppressWarnings("override")
     public void run() {
         for (int i = 0; i < 10; i++) {
             System.out.println(i);
@@ -8,7 +9,6 @@ class mythread2 extends Thread {
             try {
                 Thread.sleep(1000); // 1 second delay
             } catch (InterruptedException e) {
-                e.printStackTrace();
             }
         }
     }

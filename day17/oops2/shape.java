@@ -7,17 +7,24 @@ class Shape{
     }
 }
 class circle extends Shape{
+    @Override
     void area(){
         System.out.println("Circle");
     }
 }
 class Rectangle extends Shape{
-    void arer(){
+    @Override
+    void area(){
         System.out.println("Rectanangle");
     }
 }
 public class shape {
     public static void main(String[] args) {
-        Rectangle r = new 
+        Rectangle r = new Rectangle();
+        r.area();
+        circle c = new circle();
+        c.area();
+        Shape s = new Shape();
+        s.area();
     }
 }

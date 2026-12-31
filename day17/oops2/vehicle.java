@@ -1,21 +1,24 @@
-class Vechicl {
+package day17.oops2;
+
+class Vehicle {
+    @SuppressWarnings("unused")
     void start(){
         System.out.println("Select the type of vechicle");
     }
 }
-class Car extends Vechicl{
+class Car extends Vehicle{
     @Override
     void start(){
         System.out.println("The Car");
     }
 }
-class Bike extends Vechicl{
+class Bike extends Vehicle{
     @Override
     void start(){
         System.out.println("The bike");
     }
 }
-class Bus extends Vechicl{
+class Bus extends Vehicle{
     @Override
     void start(){
         System.out.println("The Bus");

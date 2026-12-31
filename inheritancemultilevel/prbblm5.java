@@ -2,7 +2,6 @@ package inheritancemultilevel;
 
 class animal{
     String name;
-    void
 }
 class  Dog extends animal{
     @Override
